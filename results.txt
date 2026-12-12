@@ -1,0 +1,7 @@
+suba, 90.0, A
+maha, 80.0, B
+suba, 80.0, B
+maha, 90.0, A
+re, 100.0, A
+suba, 90.0, A
+maha, 80.0, B
